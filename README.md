@@ -131,8 +131,12 @@ npm run watch
 
 ### Testing
 
+Build the server, then run the offline Apify fallback tests. They stub `fetch`,
+so you don't need an Apify token or a network connection to run them.
+
 ```bash
-npm test
+npm run build
+node --test test/apify-fallback.test.mjs
 ```
 
 ### Debugging
