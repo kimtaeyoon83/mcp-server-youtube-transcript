@@ -131,8 +131,9 @@ npm run watch
 
 ### Testing
 
-Build the server, then run the offline Apify fallback tests. They stub `fetch`,
-so you don't need an Apify token or a network connection to run them.
+Build the server, then run the offline Apify fallback tests. The tests use
+`node:test` hooks that require Node.js 18.8.0 or newer. They stub `fetch`, so you
+don't need an Apify token or a network connection to run them.
 
 ```bash
 npm run build
