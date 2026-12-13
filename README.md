@@ -137,10 +137,11 @@ npm test
 
 ### Debugging
 
-Since MCP servers communicate over stdio, debugging can be challenging. We recommend using the MCP Inspector for development:
+To inspect the local stdio server, build it and launch [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) from the project root. Check the Inspector's own Node.js requirements; they may be newer than the server's.
 
 ```bash
-npm run inspector
+npm run build
+npx @modelcontextprotocol/inspector node dist/index.js
 ```
 
 
