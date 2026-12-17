@@ -56,7 +56,7 @@ To use with Claude Desktop, add this server configuration:
   "mcpServers": {
     "youtube-transcript": {
       "command": "npx",
-      "args": ["-y", "@kimtaeyoon83/mcp-server-youtube-transcript"]
+      "args": ["-y", "@kimtaeyoon83/mcp-server-youtube-transcript@0.1.2"]
     }
   }
 }
@@ -69,7 +69,7 @@ To enable the optional `analyze_video` tool, add your TwelveLabs API key:
   "mcpServers": {
     "youtube-transcript": {
       "command": "npx",
-      "args": ["-y", "@kimtaeyoon83/mcp-server-youtube-transcript"],
+      "args": ["-y", "@kimtaeyoon83/mcp-server-youtube-transcript@0.1.2"],
       "env": {
         "TWELVELABS_API_KEY": "your-twelvelabs-api-key"
       }
@@ -85,7 +85,7 @@ If YouTube blocks your network (HTTP 429, or empty transcripts from a cloud serv
   "mcpServers": {
     "youtube-transcript": {
       "command": "npx",
-      "args": ["-y", "@kimtaeyoon83/mcp-server-youtube-transcript"],
+      "args": ["-y", "@kimtaeyoon83/mcp-server-youtube-transcript@0.1.2"],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
       }
@@ -99,7 +99,7 @@ If YouTube blocks your network (HTTP 429, or empty transcripts from a cloud serv
 [mcp-get](https://github.com/michaellatman/mcp-get) A command-line tool for installing and managing Model Context Protocol (MCP) servers.
 
 ```shell 
-npx @michaellatman/mcp-get@latest install @kimtaeyoon83/mcp-server-youtube-transcript
+npx @michaellatman/mcp-get@latest install @kimtaeyoon83/mcp-server-youtube-transcript@0.1.2
 ```
 
 ## Awesome-mcp-servers 
