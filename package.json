@@ -1,6 +1,6 @@
 {
   "name": "@kimtaeyoon83/mcp-server-youtube-transcript",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "This is an MCP server that allows you to directly download transcripts of YouTube videos.",
   "license": "MIT",
   "author": "Freddie",
